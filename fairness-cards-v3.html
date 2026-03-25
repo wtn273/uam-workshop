@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fairness Principle Cards v3 - UAM Noise Workshop</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: #f5f3ef; padding: 40px; }
+  h1 { font-family: 'Fraunces', serif; font-size: 24px; text-align: center; margin-bottom: 8px; }
+  .subtitle { text-align: center; font-size: 13px; color: #888; margin-bottom: 40px; }
+  .cards { display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; }
+
+  .card {
+    width: 480px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  .card-header {
+    padding: 20px 24px;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .card-number {
+    font-family: 'Fraunces', serif;
+    font-size: 28px; font-weight: 800;
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; flex-shrink: 0;
+  }
+  .card-title { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 700; }
+  .card-tradition { font-size: 11px; color: #999; margin-top: 2px; }
+
+  .card-body { padding: 0 24px 24px; }
+
+  .definition {
+    font-size: 15px; line-height: 1.65; color: #333;
+    padding: 16px 18px; border-radius: 10px;
+    margin-bottom: 16px; border-left: 4px solid;
+  }
+
+  .example {
+    font-size: 13px; color: #666; line-height: 1.6;
+    padding: 12px 16px; background: #fafaf7; border-radius: 8px;
+    margin-bottom: 16px;
+  }
+  .example strong { color: #333; }
+
+  .tradeoff-box {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #e0ddd8;
+  }
+  .tradeoff-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #666; padding: 10px 18px 8px; background: #f0ede8; }
+  .tradeoff-table { width: 100%; border-collapse: collapse; }
+  .tradeoff-table td { padding: 10px 16px; font-size: 13px; line-height: 1.55; vertical-align: top; border-bottom: 1px solid #eae7e2; }
+  .tradeoff-table tr:last-child td { border-bottom: none; }
+  .tradeoff-pro { background: #f0fdf4; }
+  .tradeoff-con { background: #fef2f2; }
+  .tradeoff-q { background: #fffbeb; }
+  .tradeoff-pro td:first-child { color: #16a34a; font-weight: 700; width: 40px; text-align: center; }
+  .tradeoff-con td:first-child { color: #dc2626; font-weight: 700; width: 40px; text-align: center; }
+  .tradeoff-q td:first-child { color: #b45309; font-weight: 700; width: 40px; text-align: center; }
+
+  .card-equal .card-header { background: #eff6ff; }
+  .card-equal .card-number { background: #3b82f6; }
+  .card-equal .definition { border-color: #3b82f6; background: #f0f7ff; }
+
+  .card-util .card-header { background: #fffbeb; }
+  .card-util .card-number { background: #f59e0b; }
+  .card-util .definition { border-color: #f59e0b; background: #fffcf0; }
+
+  .card-suff .card-header { background: #ecfdf5; }
+  .card-suff .card-number { background: #10b981; }
+  .card-suff .definition { border-color: #10b981; background: #f0fdf8; }
+
+  .card-prior .card-header { background: #f5f3ff; }
+  .card-prior .card-number { background: #8b5cf6; }
+  .card-prior .definition { border-color: #8b5cf6; background: #f8f5ff; }
+
+  .card-prop .card-header { background: #fdf2f8; }
+  .card-prop .card-number { background: #ec4899; }
+  .card-prop .definition { border-color: #ec4899; background: #fef5fa; }
+
+  .card-own .card-header { background: #f0f0f0; }
+  .card-own .card-number { background: #6b7280; }
+  .card-own .definition { border-color: #6b7280; background: #f5f5f5; }
+
+  @media print {
+    body { padding: 20px; background: #fff; }
+    .card { box-shadow: 0 0 0 1px #ddd; page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<h1>Fairness Principle Cards</h1>
+<p class="subtitle">Activity 3: Fair Distribution of UAM Noise.Read each principle, consider the tradeoffs, then discuss</p>
+
+<div class="cards">
+
+<!-- CARD 1: EQUAL -->
+<div class="card card-equal">
+  <div class="card-header">
+    <div class="card-number">1</div>
+    <div><div class="card-title">Equal Allocation</div><div class="card-tradition">"Everyone gets the same"</div></div>
+  </div>
+  <div class="card-body">
+    <div class="definition">Every community gets the <strong>same amount</strong> of noise exposure, regardless of differences between them.</div>
+    <div class="example"><strong>UAM example:</strong> Every Austin neighborhood receives the same number of daily flights and roughly the same noise level, whether it's Downtown, Del Valle, or Westlake.</div>
+    <div class="tradeoff-box">
+      <div class="tradeoff-label">Tradeoffs to consider</div>
+      <table class="tradeoff-table">
+        <tr class="tradeoff-pro"><td>Pro</td><td>Simple, transparent, easy to verify. No one can claim they got a worse deal.</td></tr>
+        <tr class="tradeoff-pro"><td>Pro</td><td>Treats every community as equally deserving of protection.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>Ignores existing differences. A community already near a highway gets the same noise as a quiet suburb.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>May be inefficient. Forces flights over areas where routes don't make sense.</td></tr>
+        <tr class="tradeoff-q"><td>Ask</td><td>What counts as "equal"? Same number of flights? Same decibel level? Same change from baseline?</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 2: UTILITARIAN -->
+<div class="card card-util">
+  <div class="card-header">
+    <div class="card-number">2</div>
+    <div><div class="card-title">Utilitarian</div><div class="card-tradition">"Least harm overall"</div></div>
+  </div>
+  <div class="card-body">
+    <div class="definition">Distribute flights to <strong>minimize total harm</strong> across the entire city, even if some communities bear more than others.</div>
+    <div class="example"><strong>UAM example:</strong> Route more flights over Downtown (already loud, fewer residents at night) and fewer over quiet residential areas, reducing the total number of people significantly affected.</div>
+    <div class="tradeoff-box">
+      <div class="tradeoff-label">Tradeoffs to consider</div>
+      <table class="tradeoff-table">
+        <tr class="tradeoff-pro"><td>Pro</td><td>Reduces the total number of people harmed across the whole city.</td></tr>
+        <tr class="tradeoff-pro"><td>Pro</td><td>Efficient. Routes flights where they cause the least additional disruption.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>A few communities could bear a heavy burden so others are spared. Is that fair to them?</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>"Already loud" areas are often lower-income neighborhoods. This can reinforce existing inequity.</td></tr>
+        <tr class="tradeoff-q"><td>Ask</td><td>Who defines "harm"? Is it noise level? Number of people affected? Health impact? Lost sleep?</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 3: SUFFICIENTARIAN -->
+<div class="card card-suff">
+  <div class="card-header">
+    <div class="card-number">3</div>
+    <div><div class="card-title">Sufficientarian</div><div class="card-tradition">"No one gets too much"</div></div>
+  </div>
+  <div class="card-body">
+    <div class="definition">No community should be pushed <strong>above a minimum acceptable threshold</strong> of noise. As long as everyone stays below the line, the distribution can vary.</div>
+    <div class="example"><strong>UAM example:</strong> Set a hard limit, say 55 dB combined noise, and no neighborhood can exceed it. Flights get distributed however works best, as long as no one crosses the threshold.</div>
+    <div class="tradeoff-box">
+      <div class="tradeoff-label">Tradeoffs to consider</div>
+      <table class="tradeoff-table">
+        <tr class="tradeoff-pro"><td>Pro</td><td>Everyone is guaranteed a minimum standard of protection. Clear, enforceable limit.</td></tr>
+        <tr class="tradeoff-pro"><td>Pro</td><td>Flexible. Allows variation as long as the floor is met.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>As long as everyone stays under the limit, one community could still get far more noise than another. Passing the threshold doesn't mean the burden is shared.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>Where do you set the threshold? Too high and it doesn't protect. Too low and flights can't operate.</td></tr>
+        <tr class="tradeoff-q"><td>Ask</td><td>Should the threshold be the same for all communities, or adjusted for existing noise levels?</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 4: PRIORITARIAN -->
+<div class="card card-prior">
+  <div class="card-header">
+    <div class="card-number">4</div>
+    <div><div class="card-title">Prioritarian</div><div class="card-tradition">"Protect those who've had it worst"</div></div>
+  </div>
+  <div class="card-body">
+    <div class="definition">Give <strong>extra protection</strong> to communities that are already disadvantaged. They should bear <strong>less</strong> of the new burden, not more.</div>
+    <div class="example"><strong>UAM example:</strong> East Austin and Del Valle already have high environmental burden and lower incomes. Under this principle, they'd get stricter noise limits or fewer flights than wealthier, less-burdened areas.</div>
+    <div class="tradeoff-box">
+      <div class="tradeoff-label">Tradeoffs to consider</div>
+      <table class="tradeoff-table">
+        <tr class="tradeoff-pro"><td>Pro</td><td>Directly addresses historical inequity. Communities that have suffered most get protected first.</td></tr>
+        <tr class="tradeoff-pro"><td>Pro</td><td>Prevents new technology from deepening existing environmental injustice.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>Wealthier areas bear more noise. Their residents may resist and have more political power to fight it.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>Requires agreement on who is "worst-off." Income? Race? Existing pollution? Health outcomes?</td></tr>
+        <tr class="tradeoff-q"><td>Ask</td><td>How much extra protection? A little less noise, or no flights at all over disadvantaged areas?</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 5: PROPORTIONAL -->
+<div class="card card-prop">
+  <div class="card-header">
+    <div class="card-number">5</div>
+    <div><div class="card-title">Proportional</div><div class="card-tradition">"You benefit, you bear it"</div></div>
+  </div>
+  <div class="card-body">
+    <div class="definition">Communities that <strong>benefit more</strong> from UAM service should also accept a <strong>proportionally larger share</strong> of the noise.</div>
+    <div class="example"><strong>UAM example:</strong> If Downtown and North Austin have the most vertiport demand and economic benefit from air taxis, they should also accept more of the noise, rather than routing flights over communities that don't use or benefit from the service.</div>
+    <div class="tradeoff-box">
+      <div class="tradeoff-label">Tradeoffs to consider</div>
+      <table class="tradeoff-table">
+        <tr class="tradeoff-pro"><td>Pro</td><td>Feels intuitively fair. You get what you pay for, and you pay for what you get.</td></tr>
+        <tr class="tradeoff-pro"><td>Pro</td><td>Protects communities that don't use or benefit from UAM from bearing the cost.</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>Hard to measure "benefit." Is it economic? Convenience? Jobs? Property values?</td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td>Communities near vertiports may be lower-income workers, not wealthy riders. They bear noise but may not benefit.</td></tr>
+        <tr class="tradeoff-q"><td>Ask</td><td>What if a community doesn't want the service but others route flights over them anyway?</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 6: YOUR OWN PRINCIPLE -->
+<div class="card card-own">
+  <div class="card-header">
+    <div class="card-number">6</div>
+    <div><div class="card-title">Your Own Principle</div><div class="card-tradition">"None of these fit? Define yours"</div></div>
+  </div>
+  <div class="card-body">
+    <div class="definition" style="border-color:#6b7280;background:#fafafa;min-height:100px;">
+      <span style="color:#bbb;font-style:italic;">My fairness principle:</span>
+    </div>
+    <div class="example" style="min-height:90px;">
+      <span style="color:#bbb;font-style:italic;">What it looks like for UAM noise in Austin:</span>
+    </div>
+    <div class="tradeoff-box">
+      <div class="tradeoff-label">Tradeoffs</div>
+      <table class="tradeoff-table">
+        <tr class="tradeoff-pro"><td>Pro</td><td style="height:90px;"></td></tr>
+        <tr class="tradeoff-con"><td>Con</td><td style="height:90px;"></td></tr>
+        <tr class="tradeoff-q"><td>Ask</td><td style="height:90px;"></td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

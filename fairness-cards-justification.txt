@@ -1,0 +1,96 @@
+FAIRNESS CARDS: DESIGN JUSTIFICATION
+=============================================================
+Why these principles, why principles at all, and why these tradeoffs.
+For methods and/or related works section.
+=============================================================
+
+1. WHY PRESENT FAIRNESS PRINCIPLES AT ALL?
+
+The literature shows that people do not reason about fairness in the abstract. They need concrete framings to react to. Without structured options, participants default to vague statements like "it should be fair" without interrogating what that means in practice.
+
+But the principles are not meant to constrain. They are scaffolding for deliberation. Card 6 (Your Own Principle) exists precisely because the literature shows that community-defined fairness often diverges from academic typologies. The cards give participants a starting vocabulary, then invite them to push beyond it.
+
+Key citations:
+  - Smith et al. (2024) "Recommend Me? Designing Fairness Metrics with Providers" (FAccT). Used fairness principle cards with stakeholders to co-design metrics. Found structured options helped participants articulate positions they struggled to express in open discussion.
+  - Hauptvogel et al. (2021) reviewed aircraft noise distribution through the lens of social justice research and identified recurring fairness principles (equality, need, equity, proportionality) that map to how communities actually reason about noise burden.
+
+
+2. WHY THESE FIVE PRINCIPLES?
+
+The five principles (Equal, Utilitarian, Sufficientarian, Prioritarian, Proportional) were selected because they:
+  a) Cover the major philosophical traditions in distributive justice
+  b) Map to how people actually talk about fairness in infrastructure siting (Hauptvogel et al., 2021)
+  c) Produce meaningfully different distributions when applied to UAM noise, creating real tradeoffs for participants to deliberate over
+  d) Are distinct enough to surface disagreements but overlapping enough that participants can combine or modify them
+
+These are NOT the only possible principles. They are the most commonly operationalized in allocative fairness literature and the most likely to emerge in community deliberation about environmental burdens.
+
+
+3. WHY TRADEOFFS INSTEAD OF DEFINITIONS ALONE?
+
+The literature strongly suggests that people reason about fairness through costs and benefits, not abstract definitions:
+
+  a) People treat harms and benefits asymmetrically.
+     Makov et al. (2020) found that people express weaker preferences for equality when allocating environmental harms (like building polluting facilities) than when allocating benefits (like cleanup efforts). Allocating harms is seen as inherently unfair, creating a psychological incompatibility. People do not perceive harms as a legitimate means of achieving fairness. Participants donated significantly less money to support an "equal" outcome when it involved preventing a harm than when it involved sponsoring a benefit.
+
+     This is directly relevant: UAM noise is a harm being allocated. Participants need to see the concrete costs of each principle, not just its definition.
+
+  b) Need outperforms equality and equity.
+     Schmid et al. (2021) found that equity is perceived fairer than equality, and need is perceived even fairer than equity. In Swiss wastewater studies, 80% of respondents rated a need-based policy as fair, compared to only 61% for equity and 47% for equality. The equity criterion "how hard the user worked and therefore deserved the water" was rated one of the least important (Syme et al., 1999).
+
+     This justifies the Prioritarian card and its prominent placement. It also justifies presenting tradeoffs: if participants only see definitions, they may default to "equal" without realizing its costs.
+
+  c) Community identity shapes fairness reasoning more than personal interest.
+     Bates et al. (2025) found that impact on "fishing community" heritage and identity was a stronger driver of perceived burden than personal financial effects. This means our tradeoffs need to surface community-level consequences, not just individual impacts. The tradeoff format (what happens to communities, not just individuals) is designed for this.
+
+  d) People need to see consequences, not just logic.
+     Marie et al. (2025) found that laypeople have difficulty processing efficiency when assessing environmental policies. Abstract efficiency arguments (the basis of utilitarian allocation) do not land. Concrete tradeoffs do.
+
+
+4. WHY PROCEDURAL DESIGN MATTERS AS MUCH AS THE CARDS
+
+The literature is clear that procedural justice is as important as distributive justice in determining whether people accept outcomes:
+
+  - Vilhunen et al. (2022) found that a decision process is seen as significantly fairer if affected parties are given a genuine chance to express their perspectives before a decision is finalized. If it feels "performative" or like "box-checking," it backfires. Telling residents to write questions on note cards rather than allowing them to speak is perceived as an unfair denial of their status.
+
+  - Zhang et al. (2023) found that acceptance of a local burden depends more on a person's general sense of social justice in their daily life than on the specifics of a single project. If people feel society is generally fair, they are more likely to believe that authorities have "public-serving motives."
+
+  - Piyapong and Watanabe (2014) found that poor communication and non-transparent information leads to high public anxiety and increased perceptions of risk.
+
+This justifies our whole-group deliberation format (not just individual card responses), the share-out structure (real voice, not note cards), and the "working session" framing (genuine input, not extraction).
+
+
+5. OPEN QUESTIONS FOR THE WORKSHOP (from Prana's review)
+
+  - Does the allocation principle matter if benefits outweigh or are equivalent to costs? Or is it purely about the ratio?
+  - The need-over-equity finding is interesting. How does this play out when the "need" is defined by the community vs. by researchers?
+  - How do we measure whether participants perceived the PROCESS as fair, not just the outcome? Follow-up interviews? Brief post-workshop survey? Both?
+  - How do attitudes differ between personal threat and community threat? Bates et al. suggest community identity matters more, but this may be context-dependent.
+
+
+REFERENCES
+=============================================================
+
+Bates, A., Doore, S. A., Rothwell, E., & Doore, S. (2025). Trust, fairness, and transparency: Perceptions of energy justice in Maine's offshore wind planning process. Energy Research & Social Science. https://doi.org/10.1016/j.erss.2025.104286
+
+Hauptvogel, D., Bartels, S., Schreckenberg, D., & Rothmund, T. (2021). Aircraft Noise Distribution as a Fairness Dilemma: A Review of Aircraft Noise through the Lens of Social Justice Research. International Journal of Environmental Research and Public Health, 18(14), 7399. https://doi.org/10.3390/ijerph18147399
+
+Huang, C.-H., & Seto, E. (2023). Estimates of Population Highly Annoyed from Transportation Noise in the United States: An Unfair Share of the Burden by Race and Ethnicity. Environmental Impact Assessment Review. https://doi.org/10.1016/j.eiar.2023.107338
+
+Janmaimool, P., & Watanabe, T. (2014). Evaluating Determinants of Environmental Risk Perception for Risk Management in Contaminated Sites. International Journal of Environmental Research and Public Health, 11(6), 6291. https://doi.org/10.3390/ijerph110606291
+
+Konisky, D. M., Ansolabehere, S., & Carley, S. (2020). Proximity, NIMBYism, and Public Support for Energy Infrastructure. Public Opinion Quarterly, 84(2). https://doi.org/10.1093/poq/nfaa025
+
+Makov, T., Newman, G. E., & Zauberman, G. (2020). Inconsistent allocations of harms versus benefits may exacerbate environmental inequality. Proceedings of the National Academy of Sciences, 117(16). https://doi.org/10.1073/pnas.1911116117
+
+Marie, A., Trad, H., & Strickland, B. (2025). Laypeople have difficulty processing efficiency when assessing environmental policies. Behavioural Public Policy. https://doi.org/10.1017/bpp.2025.10025
+
+Schmid, S., Vetschera, R., & Lienert, J. (2021). Testing Fairness Principles for Public Environmental Infrastructure Decisions. Group Decision and Negotiation, 30. https://doi.org/10.1007/s10726-021-09725-2
+
+Smith, J. J., Satwani, A., Burke, R., & Fiesler, C. (2024). Recommend Me? Designing Fairness Metrics with Providers. Proceedings of FAccT '24. https://doi.org/10.1145/3630106.3659044
+
+Syme, G. J., Nancarrow, B. E., & McCreddin, J. A. (1999). Defining the components of fairness in the allocation of water to environmental and human uses. Journal of Environmental Management, 57(1), 51-70.
+
+Vilhunen, T., Kojo, M., Litmanen, T., & Taebi, B. (2022). Perceptions of justice influencing community acceptance of spent nuclear fuel disposal. Journal of Risk Research, 25(3). https://doi.org/10.1080/13669877.2019.1569094
+
+Zhang, Z., & Lin, Y. (2023). Impact of perceived social justice on public acceptance toward waste disposal facilities: Evidence from China. Environmental Impact Assessment Review, 102, 107157. https://doi.org/10.1016/j.eiar.2023.107157
